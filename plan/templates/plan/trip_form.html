@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan My Trip | Decide Your Destination</title>
+
+    <style>
+        /* Hero animation */
+.hero h1 {
+    animation: slideDown 1s ease;
+}
+
+.hero p {
+    animation: fadeIn 1.5s ease;
+}
+
+/* Planning card animation */
+.container {
+    animation: fadeUp 1s ease;
+    transition: box-shadow 0.4s ease;
+}
+
+.container:hover {
+    box-shadow: 0 18px 55px rgba(25, 184, 166, 0.2);
+}
+
+/* Button animation */
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(25, 184, 166, 0.35);
+}
+
+/* Animation keyframes */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+        * {
+            box-sizing: border-box;
+        }
+        body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(8, 22, 48, 0.72),
+            rgba(8, 22, 48, 0.88)
+        ),
+        url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1920")
+        center/cover fixed no-repeat;
+}
+
+        nav {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #0B1429;
+            border-bottom: 1px solid #263957;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #19B8A6;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .nav-link:hover {
+            color: #19B8A6;
+        }
+
+        .hero {
+    text-align: center;
+    padding: 65px 20px 35px;
+    background: transparent;
+}
+
+        .hero h1 {
+            font-size: 46px;
+            margin: 0 0 15px;
+            color: white;
+        }
+
+        .hero h1 span {
+            color: #19B8A6;
+        }
+
+        .hero p {
+            color: #c1ccdc;
+            font-size: 17px;
+        }
+        .container {
+    background: rgba(15, 35, 68, 0.88);
+    backdrop-filter: blur(14px);
+
+    width: 90%;
+    max-width: 700px;
+
+    margin: 35px auto 60px;
+    padding: 35px 40px;
+
+    border-radius: 20px;
+    border: 1px solid rgba(65, 205, 220, 0.5);
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+}
+
+
+   .container h2 {
+    margin-top: 0;
+    color: #19B8A6;
+    font-size: 27px;
+}
+
+.container > p {
+    color: #c1ccdc;
+    margin-bottom: 30px;
+}
+
+        label {
+            font-weight: 600;
+            color: #e5edf7;
+        }
+
+        form p {
+            margin-bottom: 20px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 14px;
+            margin-top: 9px;
+            background: #101B35;
+            color: white;
+            border: 1px solid #405675;
+            border-radius: 9px;
+            font-size: 15px;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: 2px solid #19B8A6;
+            border-color: transparent;
+        }
+
+        input::placeholder, textarea::placeholder {
+            color: #9aa9bd;
+        }
+
+        button {
+            width: 100%;
+            padding: 16px;
+            margin-top: 15px;
+            background: #19B8A6;
+            color: #071b2a;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #FF795C;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        .error {
+            color: #ffb5b5;
+            background: #492b3b;
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            color: #aab8ca;
+            background: #0B1429;
+            border-top: 1px solid #263957;
+        }
+        @media(max-width: 700px) {
+    .container {
+        width: auto;
+        margin: 20px;
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .logo {
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">✈ DECIDE YOUR DESTINATION</div>
+        <a href="/" class="nav-link">Home</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Your Next <span>Adventure</span> Awaits</h1>
+        <p>Discover beautiful destinations and create unforgettable travel experiences.</p>
+    </section>
+
+    <div class="container">
+
+        <h2>✈ Plan Your Next Trip</h2>
+        <p>Enter your travel details and let AI create a personalised itinerary for you.</p>
+
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+
+        <form method="POST" action="{% url 'plan_trip' %}">
+            {% csrf_token %}
+
+            {{ form.as_p }}
+
+            <button type="submit">
+                ✨ Generate My AI Itinerary
+            </button>
+        </form>
+
+    </div>
+
+    <footer>
+        © 2026 Decide Your Destination | Travel smarter, explore more.
+    </footer>
+
+</body>
+</html>

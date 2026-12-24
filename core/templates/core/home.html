@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% load static %}
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Decide Your Destination</title>
+
+    <link rel="stylesheet" href="{% static 'core/style.css' %}">
+</head>
+
+<body>
+
+<nav>
+    <h2>✈ Decide YOUR Destination</h2>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+        <a href="{% url 'plan_trip' %}">Plan Trip</a>
+    </div>
+
+
+
+   
+
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <h1>Explore The World 🌍</h1>
+
+        <p>
+            Plan your dream trip with the power of Artificial Intelligence.
+            <br>
+            Discover destinations and create your perfect travel itinerary.
+        </p>
+
+        <a href="{% url 'plan_trip' %}" class="plan-button">
+            ✈ Plan Your Trip
+        </a>
+
+    </section>
+
+    <!-- Destination Gallery -->
+
+    <section class="gallery" id="destinations">
+
+        <h2>Explore Popular Destinations</h2>
+
+        <p>Discover beautiful places and start planning your next adventure.</p>
+
+        <div class="destination-container">
+
+<!-- Goa -->
+<div class="destination-card">
+    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2"
+         alt="Goa beach">
+    <h3>Goa 🇮🇳</h3>
+    <p>Enjoy beautiful beaches and exciting nightlife.</p>
+    <a href="{% url 'plan_trip' %}?destination=Goa">
+        Explore Goa
+    </a>
+</div>
+
+<!-- Dubai -->
+<div class="destination-card">
+    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c"
+         alt="Dubai">
+    <h3>Dubai 🇦🇪</h3>
+    <p>Experience luxury, shopping and modern attractions.</p>
+    <a href="{% url 'plan_trip' %}?destination=Dubai">
+        Explore Dubai
+    </a>
+</div>
+
+<!-- London -->
+<div class="destination-card">
+    <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad"
+         alt="London">
+    <h3>London 🇬🇧</h3>
+    <p>Discover famous landmarks and British culture.</p>
+    <a href="{% url 'plan_trip' %}?destination=London">
+        Explore London
+    </a>
+</div>
+
+<!-- Switzerland -->
+<div class="destination-card">
+    <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7"
+         alt="Switzerland">
+    <h3>Switzerland 🇨🇭</h3>
+    <p>Explore snowy mountains and beautiful scenery.</p>
+    <a href="{% url 'plan_trip' %}?destination=Switzerland">
+        Explore Switzerland
+    </a>
+</div>
+
+
+            <!-- Paris -->
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+                     alt="Paris">
+
+                <h3>Paris 🇫🇷</h3>
+
+                <p>Experience the beauty of the Eiffel Tower.</p>
+
+                <a href="{% url 'plan_trip' %}?destination=Paris">
+                    Explore Paris
+                </a>
+
+            </div>
+
+            <!-- Bali -->
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4"
+                     alt="Bali">
+
+                <h3>Bali 🇮🇩</h3>
+
+                <p>Enjoy tropical beaches and beautiful nature.</p>
+
+                <a href="{% url 'plan_trip' %}?destination=Bali">
+                    Explore Bali
+                </a>
+
+            </div>
+
+            <!-- Manali -->
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23"
+                     alt="Manali">
+
+                <h3>Manali 🇮🇳</h3>
+
+                <p>Discover mountains and peaceful landscapes.</p>
+
+                <a href="{% url 'plan_trip' %}?destination=Manali">
+                    Explore Manali
+                </a>
+
+            </div>
+
+            <!-- Jaipur -->
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a"
+                     alt="Jaipur">
+
+                <h3>Jaipur 🇮🇳</h3>
+
+                <p>Explore royal palaces and Indian culture.</p>
+
+                <a href="{% url 'plan_trip' %}?destination=Jaipur">
+                    Explore Jaipur
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- About Us Section -->
+
+<section class="about" id="about">
+
+    <h2>About Decide YOUR Destination</h2>
+
+    <p>
+        Decide YOUR Destination is an AI-powered travel planning
+        website designed to make travelling easier and smarter.
+    </p>
+
+    <p>
+        Users can explore destinations, enter their travel
+        preferences and receive personalised travel itineraries
+        using Artificial Intelligence.
+    </p>
+
+    <div class="about-features">
+
+        <div>
+            <h3>🌍 Explore</h3>
+            <p>Discover amazing destinations around the world.</p>
+        </div>
+
+        <div>
+            <h3>🤖 AI Powered</h3>
+            <p>Generate personalised travel itineraries.</p>
+        </div>
+
+        <div>
+            <h3>💰 Budget Friendly</h3>
+            <p>Plan trips according to your budget.</p>
+        </div>
+
+    </div>
+    
+
+</section>
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions? Get in touch with us.</p>
+
+    <div class="contact-card">
+        <h3>Decide YOUR Destination</h3>
+        <p>We are here to help you plan your journey!</p>
+    </div>
+</section>
+
+
+
+
+    <footer>
+        © 2026 Decide YOUR Destination | Travel smarter, explore more.
+    </footer>
+
+</body>
+</html>

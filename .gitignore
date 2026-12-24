@@ -1,0 +1,19 @@
+# Environment variables - keep API keys private
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Django
+db.sqlite3
+staticfiles/
+
+# IDE
+.vscode/
